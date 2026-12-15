@@ -34,7 +34,7 @@ current_member_groups:
       bio: ""
 
     - name: "Farzaneh Hojjati, Biochemistry PhD student"
-      photo: "placeholder.png"
+      photo: "Farzaneh.jpg"
       bio: ""
 
     - name: "Alexzandria Sheppard, Biochemistry PhD student"
