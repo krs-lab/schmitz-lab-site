@@ -49,6 +49,31 @@ Edit `content/publications/_index.md` and copy an existing entry. To put it on t
 
 The timeline builds itself from these entries, and its range extends to the newest year automatically. To add a new thread, add a row to `THREADS` in `layouts/shortcodes/research-arc.html` and a `--arc-<key>` colour in `assets/scss/main.scss`.
 
+## Adding or updating a person's photo
+
+Photos live in `static/images/people/`. Each person's photo is set by the `photo:` line of their entry in `content/people/_index.md`. Do not edit anything in `public/`, because it is build output, is not tracked by Git, and is regenerated on every build.
+
+**Update an existing photo** (keep the same filename):
+
+```
+cp /path/to/Kandel.jpg static/images/people/Kandel.jpg
+git add static/images/people/Kandel.jpg
+git commit -m "Update Kandel photo"
+git push
+```
+
+**Add a photo for someone who has the placeholder:**
+
+1. Copy the image into `static/images/people/` (e.g. `Lastname.jpg`).
+2. In `content/people/_index.md`, change that person's `photo: "placeholder.png"` to `photo: "Lastname.jpg"`.
+3. Commit and push both files:
+
+```
+git add static/images/people/Lastname.jpg content/people/_index.md
+git commit -m "Add Lastname photo"
+git push
+```
+
 ## Contact
 
 Karl R. Schmitz, PhD, schmitzk@udel.edu  
