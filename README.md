@@ -49,7 +49,7 @@ Edit `content/publications/_index.md` and copy an existing entry. To put it on t
 
 The timeline builds itself from these entries, and its range extends to the newest year automatically. To add a new thread, add a row to `THREADS` in `layouts/shortcodes/research-arc.html` and a `--arc-<key>` colour in `assets/scss/main.scss`.
 
-## Adding or updating a person's photo
+## Adding or updating photo
 
 Photos live in `static/images/people/`. Each person's photo is set by the `photo:` line of their entry in `content/people/_index.md`. Do not edit anything in `public/`, because it is build output, is not tracked by Git, and is regenerated on every build.
 
