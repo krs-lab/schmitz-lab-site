@@ -40,3 +40,16 @@ Pushing to the `main` branch triggers the "Deploy Hugo site to Pages" workflow (
 
 Karl R. Schmitz, PhD, schmitzk@udel.edu  
 Departments of Biological Sciences and Department of Chemistry & Biochemistry, University of Delaware, Newark, DE 19716
+
+## Adding a publication
+
+Edit `content/publications/_index.md` and copy an existing entry. To put it on the research timeline, give the `<li>` two attributes:
+
+```html
+<li data-arc="ndegron" data-date="2026-11">
+```
+
+- `data-arc` is the thread: `rtk`, `clpxp`, `adep`, `ndegron` or `legionella`. Leave it off to keep the paper in the list but off the timeline.
+- `data-date` is `YYYY-MM` (the publication month).
+
+The timeline builds itself from these entries, and its range extends to the newest year automatically. To add a new thread, add a row to `THREADS` in `layouts/shortcodes/research-arc.html` and a `--arc-<key>` colour in `assets/scss/main.scss`.

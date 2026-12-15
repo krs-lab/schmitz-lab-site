@@ -755,7 +755,7 @@ p.bg-ticker {
 .research-arc {
     $arc-label-width: 230px;
     $arc-row-gap: 0.75rem;
-    $arc-track-width: 1100px; // (2026 - 2005 + 1) * 50px
+    $arc-track-width: 1100px; // fallback only; JS sets --arc-track-width from the publication years
 
     width: 100%;
     max-width: none;              // was 700px
@@ -835,7 +835,7 @@ p.bg-ticker {
     .arc-track {
         position: relative;
         flex-shrink: 0;
-        width: $arc-track-width;
+        width: var(--arc-track-width, #{$arc-track-width});
         height: 3px;
         border-radius: 2px;
         margin-right: 0.5rem;
@@ -853,6 +853,7 @@ p.bg-ticker {
         border: 2px solid #ffffff;      // white ring separates overlapping dots
         border-radius: 50%;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        display: block;
         cursor: pointer;
         transition: transform 0.15s ease;
 
@@ -870,7 +871,7 @@ p.bg-ticker {
 
     .arc-years {
         position: relative;
-        width: $arc-track-width;
+        width: var(--arc-track-width, #{$arc-track-width});
         height: 18px;
         margin-left: calc(#{$arc-label-width} + #{$arc-row-gap});
         font-size: 0.65rem;

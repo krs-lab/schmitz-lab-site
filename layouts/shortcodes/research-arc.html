@@ -1,0 +1,54 @@
+{{- /* Research timeline. Built in the browser from the <li data-arc data-date> entries on the Publications page. */ -}}
+<div class="research-arc" id="research-arc" role="img" aria-label="Timeline of the lab's research threads by publication date. Scroll horizontally to see the full range.">
+<div class="arc-wrap"><div class="arc" id="research-arc-inner"></div></div>
+</div>
+<script>
+function buildResearchArc() {
+  // Rows of the timeline: [key, label, era]. The key must match data-arc on a publication
+  // and the colour variable --arc-<key> in assets/scss/main.scss. Add a row here for a new thread.
+  var THREADS = [
+    ["rtk", "RTK / EGFR structural biology", "PhD"],
+    ["clpxp", "AAA+ protease mechanism (ClpXP)", "Postdoc"],
+    ["adep", "Antibacterial ADEPs", ""],
+    ["ndegron", "Mycobacterial proteostasis &amp; N-degron pathway", "PI"],
+    ["legionella", "<i>Legionella</i> effectors", "PI"]
+  ];
+  var PX_YEAR = 50;
+  var root = document.getElementById("research-arc-inner");
+  var items = document.querySelectorAll(".publications-list li[data-arc][data-date]");
+  if (!root || !items.length) return;
+
+  var pubs = [], i, minY = 9999, maxY = new Date().getFullYear();
+  for (i = 0; i < items.length; i++) {
+    var li = items[i], p = li.getAttribute("data-date").split("-");
+    var y = parseInt(p[0], 10), m = parseInt(p[1] || "1", 10);
+    if (!y) continue;
+    var em = li.querySelector("em");
+    if (!li.id) li.id = "pub-" + (i + 1);
+    pubs.push({ key: li.getAttribute("data-arc"), y: y, m: m, id: li.id,
+                title: (em ? em.textContent.trim() : "Publication") + ", " + y });
+    if (y < minY) minY = y;
+    if (y > maxY) maxY = y;
+  }
+  var years = maxY - minY + 1;
+  root.style.setProperty("--arc-track-width", years * PX_YEAR + "px");
+
+  var html = "", t, k;
+  for (t = 0; t < THREADS.length; t++) {
+    html += '<div class="arc-row" style="--c:var(--arc-' + THREADS[t][0] + ')"><div class="arc-label">' + THREADS[t][1] +
+            (THREADS[t][2] ? ' <span class="arc-era">(' + THREADS[t][2] + ')</span>' : "") + '</div><div class="arc-track">';
+    for (k = 0; k < pubs.length; k++) {
+      if (pubs[k].key !== THREADS[t][0]) continue;
+      var left = ((pubs[k].y - minY) * 12 + (pubs[k].m - 1)) * PX_YEAR / 12;
+      html += '<a class="arc-dot ' + pubs[k].key + '" href="#' + pubs[k].id + '" style="left:' + left.toFixed(1) +
+              'px" title="' + pubs[k].title.replace(/"/g, "&quot;") + '"></a>';
+    }
+    html += "</div></div>";
+  }
+  html += '<div class="arc-years">';
+  for (k = 0; k < years; k++) html += '<span class="arc-year-tick" style="left:' + k * PX_YEAR + 'px">' + (minY + k) + "</span>";
+  root.innerHTML = html + "</div>";
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", buildResearchArc);
+else buildResearchArc();
+</script>
