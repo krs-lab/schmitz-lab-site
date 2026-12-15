@@ -32,7 +32,7 @@ Fei F, <span class="author-grad">Burnside CM</span>, Lun S, Wee D, Kaur M,  <spa
    <li data-arc="ndegron" data-date="2026-07">
     <span class="author-grad">Anderson HR</span>,  <span class="author-grad">Kandel P</span>,  <span class="author-grad">Ogbonna EC</span>, <strong>Schmitz KR</strong>. <a href="https://www.biorxiv.org/content/10.64898/2026.06.30.735635v1" target="_blank" rel="noopener">Phosphoarginine modulates oligomerization and repressor activity of mycobacterial ClpC2</a>. <em>bioRxiv</em> [Preprint]. 2026 Jul 1:2026.06.30.735635. doi: 10.64898/2026.06.30.735635. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42427542/" target="_blank" rel="noopener">42427542</a>; PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13345244/" target="_blank" rel="noopener">PMC13345244</a>.
    </li>
-   <li>
+   <li data-arc="collab" data-date="2026-06">
    Das K, Dzurik KG, Singh Y, Yu Y, <strong>Schmitz KR</strong>, Schrader JM, Childers WS, Bird JG. <a href="https://www.biorxiv.org/content/10.64898/2026.06.30.735635v1" target="_blank" rel="noopener">The <i>E. coli</i> DEAD box ATPase CsdA is a NAD+ capped RNA binding protein</a>. <em>bioRxiv</em> [Preprint]. 2026 Jun 4:2026.06.03.730015. doi: 10.64898/2026.06.03.730015. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42282715/" target="_blank" rel="noopener">42282715</a>; PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13252401/" target="_blank" rel="noopener">PMC13252401</a>.
    </li>
    <li data-arc="legionella" data-date="2026-08">
@@ -48,7 +48,7 @@ Fei F, <span class="author-grad">Burnside CM</span>, Lun S, Wee D, Kaur M,  <spa
 	<a href="https://elifesciences.org/reviewed-preprints/98528" target="_blank" rel="noopener">Toxin-based screening of C-terminal tags in <i>Escherichia coli</i> reveals the exceptional potency of ssrA-like degrons</a>. 
 	<em>eLife</em>. 2024 June 14. doi: 10.7554/eLife.98528.1.sa3. PubMed PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/38352471/" target="_blank" rel="noopener">38352471</a>; PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10862746/" target="_blank" rel="noopener">PMC10862746</a>.
    </li>
-    <li>
+    <li data-arc="collab" data-date="2024-04">
 	Shi Y, Huang D, Song C, Cao R, Wang Z, Wang D, Zhao L, Xu X, Lu C, Xiong F, Zhao H, Li S, Zhou Q, Luo S, Hu D, Zhang Y, Wang C, Shen Y, Su W, Wu Y, <strong>Schmitz KR</strong>, Wei S, Song W. 
 	<a href="https://www.nature.com/articles/s41467-024-47670-1" target="_blank" rel="noopener">Diphthamide deficiency promotes association of eEF2 with p53 to induce p21 expression and neural crest defects</a>. 
 	<em>Nat Commun</em>. 2024 Apr 26;15(1):3301. doi: 10.1038/s41467-024-47670-1. PubMed PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/38671004/" target="_blank" rel="noopener">38671004</a>; PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11053169/" target="_blank" rel="noopener">PMC11053169</a>.

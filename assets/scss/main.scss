@@ -13,6 +13,7 @@
     --arc-adep: #b23a48;       // Antibacterial ADEPs
     --arc-ndegron: #2f8f46;    // Mycobacterial proteostasis / N-degron pathway
     --arc-legionella: #e0a100; // Legionella effectors
+    --arc-collab: #6c757d;     // Collaborations
 }
 
 
@@ -867,6 +868,7 @@ p.bg-ticker {
         &.adep { background: var(--arc-adep); }
         &.ndegron { background: var(--arc-ndegron); }
         &.legionella { background: var(--arc-legionella); }
+        &.collab { background: var(--arc-collab); }
     }
 
     .arc-years {
