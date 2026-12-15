@@ -36,12 +36,7 @@ Use `hugo server` for previewing changes, since a plain build points links at th
 
 Pushing to the `main` branch triggers the "Deploy Hugo site to Pages" workflow (`.github/workflows`), which builds the site with Hugo (`--gc --minify`) and publishes it to GitHub Pages. Changes usually appear within a few minutes.
 
-## Contact
-
-Karl R. Schmitz, PhD, schmitzk@udel.edu  
-Departments of Biological Sciences and Department of Chemistry & Biochemistry, University of Delaware, Newark, DE 19716
-
-## Adding a publication
+## Adding publication
 
 Edit `content/publications/_index.md` and copy an existing entry. To put it on the research timeline, give the `<li>` two attributes:
 
@@ -53,3 +48,9 @@ Edit `content/publications/_index.md` and copy an existing entry. To put it on t
 - `data-date` is `YYYY-MM` (the publication month).
 
 The timeline builds itself from these entries, and its range extends to the newest year automatically. To add a new thread, add a row to `THREADS` in `layouts/shortcodes/research-arc.html` and a `--arc-<key>` colour in `assets/scss/main.scss`.
+
+## Contact
+
+Karl R. Schmitz, PhD, schmitzk@udel.edu  
+Departments of Biological Sciences and Department of Chemistry & Biochemistry, University of Delaware, Newark, DE 19716
+
