@@ -38,7 +38,7 @@ current_member_groups:
       bio: ""
 
     - name: "Alexzandria Sheppard, Biochemistry PhD student"
-      photo: "placeholder.png"
+      photo: "Alexzandria.jpg"
       bio: ""
 
     - name: "Visnu Chowdhury, Bioinformatics Data Science MS student"
