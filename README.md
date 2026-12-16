@@ -105,11 +105,6 @@ The site is registered in Google Search Console as a URL-prefix property:
 - Google search: `site:krs-lab.github.io/schmitz-lab-site`
 - Search Console: **Pages** report shows what is indexed and why anything is excluded.
 
-### Tips
-- Indexing can take a few days to a few weeks.
-- Inbound links help (UD department page, PI profile, Google Scholar, ORCID).
-- Keep a descriptive `<title>` and `<meta name="description">` on each page.
-
 ## Contact
 
 Karl R. Schmitz, PhD, schmitzk@udel.edu  
