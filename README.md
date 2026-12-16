@@ -58,7 +58,7 @@ Photos live in `static/images/people/`. Each person's photo is set by the `photo
 ```
 cp public/images/people/Buehler.jpg static/images/people/Buehler.jpg
 git add static/images/people/Buehler.jpg
-git commit -m "Update Kandel photo"
+git commit -m "Update student photo"
 git push
 ```
 
@@ -73,6 +73,42 @@ git add static/images/people/Lastname.jpg content/people/_index.md
 git commit -m "Add Lastname photo"
 git push
 ```
+
+## Google Search Console / SEO
+
+The site is registered in Google Search Console as a URL-prefix property:
+`https://krs-lab.github.io/schmitz-lab-site/`
+
+### Ownership verification
+- Method: HTML file
+- File: `static/google34d9585bbb78f36d.html`
+- **Do not delete this file.** Removing it un-verifies the property.
+- Hugo copies `static/` to the site root, so the file is served at
+  `https://krs-lab.github.io/schmitz-lab-site/google34d9585bbb78f36d.html`
+
+### How it was set up
+1. Add a property in Search Console (https://search.google.com/search-console) using the URL prefix above (keep the trailing slash).
+2. Choose the **HTML file** verification method and download the file.
+3. Put the file in `static/`, commit, and push.
+4. Wait for the GitHub Pages deploy, open the file's URL to confirm it loads, then click **Verify**.
+
+### Requesting indexing
+1. In Search Console, paste a page URL into the top search bar and let it inspect.
+2. Click **Request indexing**.
+3. Repeat for the homepage and the main pages (`/research/`, `/people/`, `/publications/`, `/resources/`). Do this again after major new pages are added.
+
+### Sitemap
+- Hugo generates it automatically at `https://krs-lab.github.io/schmitz-lab-site/sitemap.xml`
+- Submit `sitemap.xml` under **Sitemaps** in Search Console.
+
+### Checking indexing status
+- Google search: `site:krs-lab.github.io/schmitz-lab-site`
+- Search Console: **Pages** report shows what is indexed and why anything is excluded.
+
+### Tips
+- Indexing can take a few days to a few weeks.
+- Inbound links help (UD department page, PI profile, Google Scholar, ORCID).
+- Keep a descriptive `<title>` and `<meta name="description">` on each page.
 
 ## Contact
 
