@@ -56,8 +56,8 @@ Photos live in `static/images/people/`. Each person's photo is set by the `photo
 **Update an existing photo** (keep the same filename):
 
 ```
-cp /path/to/Kandel.jpg static/images/people/Kandel.jpg
-git add static/images/people/Kandel.jpg
+cp public/images/people/Buehler.jpg static/images/people/Buehler.jpg
+git add static/images/people/Buehler.jpg
 git commit -m "Update Kandel photo"
 git push
 ```
