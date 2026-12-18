@@ -41,7 +41,7 @@ current_member_groups:
       photo: "Alexzandria.jpg"
       bio: ""
 
-    - name: "Visnu Chowdhury, Bioinformatics Data Science MS student"
+    - name: "Visnu Chowdhury, Bioinformatics Data Science PhD student"
       photo: "Visnu.jpg"
       bio: "Visnu is working on improving computational methods to predict functional classes of *Legionella* effectors, paired with bench validation to test those predictions - combining his clinical, basic biological, and computational background to advance mechanistic understanding of host-pathogen interactions."
 
