@@ -70,7 +70,7 @@ current_member_groups:
       bio: ""
 
     - name: "Kaia Griffin, Biological Sciences"
-      photo: "placeholder.png"
+      photo: "Griffin.jpg"
       bio: ""
  
     - name: "Yuehui Lu, Biological Sciences"
