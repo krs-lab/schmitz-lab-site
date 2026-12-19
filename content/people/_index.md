@@ -199,7 +199,7 @@ former_member_groups:
        current_position: "Current position: Clinical Care Tech - Tufts Medical Center"
 
      - name: "Thomas Swayne, Biochemistry BS"
-       photo: "placeholder.png"
+       photo: "Swayne.png"
        details: "Undergraduate researcher (2017–2020)"
        current_position: "Current position: Director of Biological Safety - Boston Public Health"
 
