@@ -174,7 +174,7 @@ former_member_groups:
        current_position: "Current position: Bartender"
 
      - name: "Ryan Buchser, Chemical Engineering BChE"
-       photo: "placeholder.png"
+       photo: "Buchser.jpg"
        details: "Undergraduate researcher (2018-2019)"
        current_position: "Current position: PhD student - Contreras Lab, UT Austin"
 
