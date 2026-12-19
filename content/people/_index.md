@@ -41,6 +41,10 @@ current_member_groups:
       photo: "Alexzandria.jpg"
       bio: ""
 
+    - name: "Lauren Huckabay, Microbiology PhD student"
+      photo: "Huckabay.png"
+      bio:
+
     - name: "Visnu Chowdhury, Bioinformatics Data Science PhD student"
       photo: "Visnu.jpg"
       bio: "Visnu is working on improving computational methods to predict functional classes of *Legionella* effectors, paired with bench validation to test those predictions - combining his clinical, basic biological, and computational background to advance mechanistic understanding of host-pathogen interactions."
@@ -204,7 +208,7 @@ former_member_groups:
        current_position: "Current position: Director of Biological Safety - Boston Public Health"
 
      - name: "Darian Yang, Biochemistry BS"
-       photo: "placeholder.png"
+       photo: "Darian.jpg"
        details: "Undergraduate researcher (2017–2018)"
        current_position: "Current position: Postdoc, Københavns Universitet - University of Copenhagen"
 ---
