@@ -179,7 +179,7 @@ former_member_groups:
        current_position: "Current position: PhD student - Contreras Lab, UT Austin"
 
      - name: "Priyanka Bheemreddy, Biological Sciences BA"
-       photo: "placeholder.png"
+       photo: "Bheemreddy.jpg"
        details: "Undergraduate researcher (2018-2021)"
        current_position: "Current position: MD at ChristianaCare"
 
