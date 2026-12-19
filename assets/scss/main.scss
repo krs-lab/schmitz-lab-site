@@ -69,7 +69,7 @@ body {
         // gets pushed to a second line on narrow phones. Caps at 50px so
         // desktop/tablet rendering is unchanged from before.
         font-size: clamp(1.5rem, 7vw, 50px);
-        letter-spacing: 0.1em;   // Controls the tracking spacing between characters
+        letter-spacing: 0.18em;   // Controls the tracking spacing between characters
         font-weight: normal;
         margin: 0;
         display: inline-block; // Keeps the text layout tracking tight and inline
