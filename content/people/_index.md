@@ -66,7 +66,7 @@ current_member_groups:
       bio: ""
 
     - name: "Maame Agyeman, Medical Diagnostics"
-      photo: "placeholder.png"
+      photo: "Maame.jpg"
       bio: ""
 
     - name: "Kaia Griffin, Biological Sciences"
