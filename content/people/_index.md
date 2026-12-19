@@ -58,7 +58,7 @@ current_member_groups:
       bio: ""
 
     - name: "Catherine Mitchell, Medical Laboratory Science"
-      photo: "placeholder.png"
+      photo: "Mitchell.jpg"
       bio: ""
 
     - name: "Malcolm Blenkhorn, Biological Sciences"
