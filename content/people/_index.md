@@ -189,7 +189,7 @@ former_member_groups:
        current_position: "Current position: Associate Scientist - Merck"
 
      - name: "Leah Ferguson, Agriculture & Natural Resources BS"
-       photo: "placeholder.png"
+       photo: "Ferguson.jpg"
        details: "Undergraduate researcher (2018–2019)"
        current_position: "Current position: Veterinarian"
 
