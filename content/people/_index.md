@@ -144,7 +144,7 @@ former_member_groups:
        current_position: "Current position: Medical Student - Drexel University"
 
      - name: "Gabriel Ma, Biomedical Engineering BBE"
-       photo: "placeholder.png"
+       photo: "Gabriel.jpg"
        details: "Undergraduate researcher (2023-2025)"
        current_position: "Current position: Medical Assistant - Cardiology Consultants of Philadelphia"
 
