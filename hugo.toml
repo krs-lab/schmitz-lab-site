@@ -4,7 +4,7 @@ title = 'Schmitz Lab'
 theme = 'schmitz-lab-theme'
 
 [params]
-    description = 'Structural Biology, Microbiology, and Biochemistry Research at the University of Delaware.'
+    description = 'The Schmitz Lab at the University of Delaware investigates Clp proteases, protein quality control, and proteostasis using structural and computational biology, biochemistry, and microbiology.'
     institution = 'University of Delaware'
     department = 'Department of Biological Sciences'
     department2 = 'Department of Chemistry & Biochemistry'
@@ -12,7 +12,7 @@ theme = 'schmitz-lab-theme'
     
     # Research keywords for the running marquee ticker
     ticker_keywords = [
-        "Structural Biology", "Microbiology", "Biochemistry", "Proteostasis", 
+        "Structural Biology", "Computational Biology", "Microbiology", "Biochemistry", "Proteostasis", 
         "AAA+ Enzymes", "X-ray Crystallography", "Protein Structure", 
         "Enzyme Kinetics", "Metalloproteases", "Assay Development"
     ]

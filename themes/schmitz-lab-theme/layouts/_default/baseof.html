@@ -22,16 +22,14 @@
             {{ if (fileExists "static/images/logo.png") }}
                 <img src="{{ "images/logo.png" | relURL }}" alt="Schmitz Lab Logo" class="site-logo-img">
             {{ else }}
-                <h1 class="fallback-text-logo">
-                   	<a href="{{ "" | relURL }}" class="logo-link" title="Return to Schmitz Lab Homepage">
-		    		<span class="blue-letter">S</span>
-		    		<span class="gray-letter">C H M</span>
-		    		<span class="icon-letter">I</span>
-		    		<span class="gray-letter">T Z</span>
-		    		<span class="blue-letter">L</span>
-		    		<span class="gray-letter">A B</span>
-		    	</a>
-	        </h1>
+		<h1 class="fallback-text-logo">
+    			<a href="{{ "" | relURL }}"
+       			   class="logo-link"
+       			   title="Return to Schmitz Lab Homepage"
+       			   aria-label="Schmitz Lab Homepage">
+        		   <span class="blue-letter">S</span><span class="gray-letter">CHM</span><span class="icon-letter">I</span><span class="gray-letter">TZ</span><span class="blue-letter">L</span><span class="gray-letter">AB</span>
+    			</a>
+		</h1>
             {{ end }}
         </div>
 
