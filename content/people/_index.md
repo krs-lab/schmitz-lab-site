@@ -169,7 +169,7 @@ former_member_groups:
        current_position: "Current position: Philadelphia college of Osteopathic Medicine"
 
      - name: "Christian Sullivan, Medical Diagnostics BS"
-       photo: "placeholder.png"
+       photo: "Sullivan.jpg"
        details: "Undergraduate researcher (2018–2021)"
        current_position: "Current position: Bartender"
 
