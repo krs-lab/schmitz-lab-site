@@ -154,7 +154,7 @@ former_member_groups:
        current_position: "Current position: Food Science and Technology PhD student, Virginia Tech"
 
      - name: "John Routzahn, Medical & Molecular Sciences BS"
-       photo: "placeholder.png"
+       photo: "Routzahn.jpg"
        details: "Undergraduate researcher (2022-2023)"
        current_position: "Current position: "
 
