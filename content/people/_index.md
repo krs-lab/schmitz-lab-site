@@ -50,7 +50,7 @@ current_member_groups:
    
 
     - name: "Lukas Pike, Biological Sciences"
-      photo: "placeholder.png"
+      photo: "Lukas.jpg"
       bio: ""
 
     - name: "Tejvir Gill, Biochemistry"
